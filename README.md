@@ -4,11 +4,11 @@ This is a Next js application that demonstrates how to use the new Activity comp
 
 # Development Environment
 
-Visual studio code
-React 19
-React Dom 19
-Next 16
-Tailwind v4
+-   Visual studio code
+-   React 19
+-   React Dom 19
+-   Next 16
+-   Tailwind v4
 
 # Useful Websites
 
